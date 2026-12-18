@@ -1,0 +1,60 @@
+{
+  "reference_date": "2026-12-18",
+  "seats": 21,
+  "bills": [
+    {
+      "id": "PL 101/2026",
+      "title": "Bike lanes on Central Avenue",
+      "author": "Ana",
+      "stage": "debate",
+      "votes_for": 0,
+      "votes_against": 0,
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "PL 087/2026",
+      "title": "Night bus service",
+      "author": "Bruno",
+      "stage": "voted",
+      "votes_for": 11,
+      "votes_against": 10,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "PL 064/2026",
+      "title": "School meals local sourcing",
+      "author": "Carla",
+      "stage": "enacted",
+      "votes_for": 18,
+      "votes_against": 2,
+      "updated": "2026-10-15"
+    },
+    {
+      "id": "PL 112/2026",
+      "title": "Park lighting",
+      "author": "Ana",
+      "stage": "committee",
+      "votes_for": 0,
+      "votes_against": 0,
+      "updated": "2026-07-01"
+    },
+    {
+      "id": "PL 039/2026",
+      "title": "Market fair permits",
+      "author": "Diego",
+      "stage": "archived",
+      "votes_for": 4,
+      "votes_against": 15,
+      "updated": "2026-06-20"
+    },
+    {
+      "id": "PL 120/2026",
+      "title": "Library opening hours",
+      "author": "Carla",
+      "stage": "proposed",
+      "votes_for": 0,
+      "votes_against": 0,
+      "updated": "2026-12-15"
+    }
+  ]
+}
